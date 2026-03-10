@@ -1,0 +1,6532 @@
+{
+  "customers": [
+    {
+      "id": "C0001",
+      "first_name": "湊",
+      "last_name": "高橋",
+      "full_name": "高橋 湊",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-04-03 06:03:09"
+    },
+    {
+      "id": "C0002",
+      "first_name": "愛",
+      "last_name": "木村",
+      "full_name": "木村 愛",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-11-02 06:03:09"
+    },
+    {
+      "id": "C0003",
+      "first_name": "蓮",
+      "last_name": "佐藤",
+      "full_name": "佐藤 蓮",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-09-25 06:03:09"
+    },
+    {
+      "id": "C0004",
+      "first_name": "陽菜",
+      "last_name": "山本",
+      "full_name": "山本 陽菜",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2026-01-24 06:03:09"
+    },
+    {
+      "id": "C0005",
+      "first_name": "拓海",
+      "last_name": "松本",
+      "full_name": "松本 拓海",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-12-08 06:03:09"
+    },
+    {
+      "id": "C0006",
+      "first_name": "莉子",
+      "last_name": "清水",
+      "full_name": "清水 莉子",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-09-11 06:03:09"
+    },
+    {
+      "id": "C0007",
+      "first_name": "紬",
+      "last_name": "木村",
+      "full_name": "木村 紬",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-09-01 06:03:09"
+    },
+    {
+      "id": "C0008",
+      "first_name": "湊",
+      "last_name": "加藤",
+      "full_name": "加藤 湊",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-12-23 06:03:09"
+    },
+    {
+      "id": "C0009",
+      "first_name": "愛",
+      "last_name": "鈴木",
+      "full_name": "鈴木 愛",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-11-10 06:03:09"
+    },
+    {
+      "id": "C0010",
+      "first_name": "翔太",
+      "last_name": "清水",
+      "full_name": "清水 翔太",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-09-30 06:03:09"
+    },
+    {
+      "id": "C0011",
+      "first_name": "愛",
+      "last_name": "佐藤",
+      "full_name": "佐藤 愛",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-04-10 06:03:09"
+    },
+    {
+      "id": "C0012",
+      "first_name": "芽依",
+      "last_name": "井上",
+      "full_name": "井上 芽依",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-03-06 06:03:09"
+    },
+    {
+      "id": "C0013",
+      "first_name": "優子",
+      "last_name": "小林",
+      "full_name": "小林 優子",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-06-25 06:03:09"
+    },
+    {
+      "id": "C0014",
+      "first_name": "凛",
+      "last_name": "林",
+      "full_name": "林 凛",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-10-13 06:03:09"
+    },
+    {
+      "id": "C0015",
+      "first_name": "莉子",
+      "last_name": "吉田",
+      "full_name": "吉田 莉子",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-05-06 06:03:09"
+    },
+    {
+      "id": "C0016",
+      "first_name": "芽依",
+      "last_name": "中村",
+      "full_name": "中村 芽依",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-04-26 06:03:09"
+    },
+    {
+      "id": "C0017",
+      "first_name": "愛",
+      "last_name": "小林",
+      "full_name": "小林 愛",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-04-18 06:03:09"
+    },
+    {
+      "id": "C0018",
+      "first_name": "健太",
+      "last_name": "山田",
+      "full_name": "山田 健太",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-05-18 06:03:09"
+    },
+    {
+      "id": "C0019",
+      "first_name": "健太",
+      "last_name": "小林",
+      "full_name": "小林 健太",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-07-05 06:03:09"
+    },
+    {
+      "id": "C0020",
+      "first_name": "一郎",
+      "last_name": "池田",
+      "full_name": "池田 一郎",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-05-16 06:03:09"
+    },
+    {
+      "id": "C0021",
+      "first_name": "陽菜",
+      "last_name": "山口",
+      "full_name": "山口 陽菜",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-09-25 06:03:09"
+    },
+    {
+      "id": "C0022",
+      "first_name": "紬",
+      "last_name": "前田",
+      "full_name": "前田 紬",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-08-14 06:03:09"
+    },
+    {
+      "id": "C0023",
+      "first_name": "凛",
+      "last_name": "中村",
+      "full_name": "中村 凛",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-09-29 06:03:09"
+    },
+    {
+      "id": "C0024",
+      "first_name": "美咲",
+      "last_name": "小林",
+      "full_name": "小林 美咲",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-09-07 06:03:09"
+    },
+    {
+      "id": "C0025",
+      "first_name": "陽菜",
+      "last_name": "井上",
+      "full_name": "井上 陽菜",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-05-19 06:03:09"
+    },
+    {
+      "id": "C0026",
+      "first_name": "紬",
+      "last_name": "山口",
+      "full_name": "山口 紬",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-01-11 06:03:09"
+    },
+    {
+      "id": "C0027",
+      "first_name": "一郎",
+      "last_name": "中村",
+      "full_name": "中村 一郎",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2026-01-26 06:03:09"
+    },
+    {
+      "id": "C0028",
+      "first_name": "美咲",
+      "last_name": "井上",
+      "full_name": "井上 美咲",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-10-19 06:03:09"
+    },
+    {
+      "id": "C0029",
+      "first_name": "悠真",
+      "last_name": "阿部",
+      "full_name": "阿部 悠真",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-08-07 06:03:09"
+    },
+    {
+      "id": "C0030",
+      "first_name": "愛",
+      "last_name": "小林",
+      "full_name": "小林 愛",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-02-15 06:03:09"
+    },
+    {
+      "id": "C0031",
+      "first_name": "新",
+      "last_name": "松本",
+      "full_name": "松本 新",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-07-10 06:03:09"
+    },
+    {
+      "id": "C0032",
+      "first_name": "凛",
+      "last_name": "田中",
+      "full_name": "田中 凛",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-04-11 06:03:09"
+    },
+    {
+      "id": "C0033",
+      "first_name": "大輝",
+      "last_name": "松本",
+      "full_name": "松本 大輝",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-02-07 06:03:09"
+    },
+    {
+      "id": "C0034",
+      "first_name": "陽菜",
+      "last_name": "中村",
+      "full_name": "中村 陽菜",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2026-01-03 06:03:09"
+    },
+    {
+      "id": "C0035",
+      "first_name": "新",
+      "last_name": "山本",
+      "full_name": "山本 新",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-06-28 06:03:09"
+    },
+    {
+      "id": "C0036",
+      "first_name": "美咲",
+      "last_name": "石川",
+      "full_name": "石川 美咲",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-01-11 06:03:09"
+    },
+    {
+      "id": "C0037",
+      "first_name": "美咲",
+      "last_name": "井上",
+      "full_name": "井上 美咲",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-03-14 06:03:09"
+    },
+    {
+      "id": "C0038",
+      "first_name": "大輝",
+      "last_name": "木村",
+      "full_name": "木村 大輝",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-11-13 06:03:09"
+    },
+    {
+      "id": "C0039",
+      "first_name": "一郎",
+      "last_name": "中村",
+      "full_name": "中村 一郎",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-04-29 06:03:09"
+    },
+    {
+      "id": "C0040",
+      "first_name": "莉子",
+      "last_name": "清水",
+      "full_name": "清水 莉子",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-02-10 06:03:09"
+    },
+    {
+      "id": "C0041",
+      "first_name": "美咲",
+      "last_name": "山本",
+      "full_name": "山本 美咲",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-01-06 06:03:09"
+    },
+    {
+      "id": "C0042",
+      "first_name": "湊",
+      "last_name": "林",
+      "full_name": "林 湊",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-06-22 06:03:09"
+    },
+    {
+      "id": "C0043",
+      "first_name": "一郎",
+      "last_name": "山口",
+      "full_name": "山口 一郎",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-12-13 06:03:09"
+    },
+    {
+      "id": "C0044",
+      "first_name": "陸",
+      "last_name": "松本",
+      "full_name": "松本 陸",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-06-13 06:03:09"
+    },
+    {
+      "id": "C0045",
+      "first_name": "優子",
+      "last_name": "清水",
+      "full_name": "清水 優子",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-05-24 06:03:09"
+    },
+    {
+      "id": "C0046",
+      "first_name": "一郎",
+      "last_name": "橋本",
+      "full_name": "橋本 一郎",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2024-11-03 06:03:09"
+    },
+    {
+      "id": "C0047",
+      "first_name": "悠真",
+      "last_name": "高橋",
+      "full_name": "高橋 悠真",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-07-01 06:03:09"
+    },
+    {
+      "id": "C0048",
+      "first_name": "芽依",
+      "last_name": "小林",
+      "full_name": "小林 芽依",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-10-20 06:03:09"
+    },
+    {
+      "id": "C0049",
+      "first_name": "拓海",
+      "last_name": "吉田",
+      "full_name": "吉田 拓海",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2026-01-24 06:03:09"
+    },
+    {
+      "id": "C0050",
+      "first_name": "美咲",
+      "last_name": "松本",
+      "full_name": "松本 美咲",
+      "is_fraud": false,
+      "fraud_type": null,
+      "created_at": "2025-08-17 06:03:09"
+    },
+    {
+      "id": "FR0001",
+      "first_name": "朝陽",
+      "last_name": "林",
+      "full_name": "林 朝陽",
+      "is_fraud": true,
+      "fraud_type": "fraud_ring",
+      "created_at": "2025-01-27 06:03:09"
+    },
+    {
+      "id": "FR0002",
+      "first_name": "湊",
+      "last_name": "小林",
+      "full_name": "小林 湊",
+      "is_fraud": true,
+      "fraud_type": "fraud_ring",
+      "created_at": "2025-07-12 06:03:09"
+    },
+    {
+      "id": "FR0003",
+      "first_name": "朝陽",
+      "last_name": "林",
+      "full_name": "林 朝陽",
+      "is_fraud": true,
+      "fraud_type": "fraud_ring",
+      "created_at": "2024-06-19 06:03:09"
+    },
+    {
+      "id": "FR0004",
+      "first_name": "優子",
+      "last_name": "井上",
+      "full_name": "井上 優子",
+      "is_fraud": true,
+      "fraud_type": "fraud_ring",
+      "created_at": "2024-09-05 06:03:09"
+    },
+    {
+      "id": "FR0005",
+      "first_name": "大輝",
+      "last_name": "山本",
+      "full_name": "山本 大輝",
+      "is_fraud": true,
+      "fraud_type": "fraud_ring",
+      "created_at": "2024-07-02 06:03:09"
+    },
+    {
+      "id": "FR0006",
+      "first_name": "芽依",
+      "last_name": "高橋",
+      "full_name": "高橋 芽依",
+      "is_fraud": true,
+      "fraud_type": "fraud_ring",
+      "created_at": "2024-09-14 06:03:09"
+    },
+    {
+      "id": "FR0007",
+      "first_name": "悠真",
+      "last_name": "加藤",
+      "full_name": "加藤 悠真",
+      "is_fraud": true,
+      "fraud_type": "fraud_ring",
+      "created_at": "2024-08-19 06:03:09"
+    },
+    {
+      "id": "FR0008",
+      "first_name": "葵",
+      "last_name": "橋本",
+      "full_name": "橋本 葵",
+      "is_fraud": true,
+      "fraud_type": "fraud_ring",
+      "created_at": "2024-10-18 06:03:09"
+    },
+    {
+      "id": "ML0001",
+      "first_name": "陽菜",
+      "last_name": "吉田",
+      "full_name": "吉田 陽菜",
+      "is_fraud": true,
+      "fraud_type": "money_laundering",
+      "created_at": "2025-05-06 06:03:09"
+    },
+    {
+      "id": "ML0002",
+      "first_name": "拓海",
+      "last_name": "中村",
+      "full_name": "中村 拓海",
+      "is_fraud": true,
+      "fraud_type": "money_laundering",
+      "created_at": "2025-04-01 06:03:09"
+    },
+    {
+      "id": "ML0003",
+      "first_name": "莉子",
+      "last_name": "山田",
+      "full_name": "山田 莉子",
+      "is_fraud": true,
+      "fraud_type": "money_laundering",
+      "created_at": "2024-08-29 06:03:09"
+    },
+    {
+      "id": "ML0004",
+      "first_name": "芽依",
+      "last_name": "鈴木",
+      "full_name": "鈴木 芽依",
+      "is_fraud": true,
+      "fraud_type": "money_laundering",
+      "created_at": "2024-03-15 06:03:09"
+    },
+    {
+      "id": "ML0005",
+      "first_name": "花子",
+      "last_name": "阿部",
+      "full_name": "阿部 花子",
+      "is_fraud": true,
+      "fraud_type": "money_laundering",
+      "created_at": "2025-12-22 06:03:09"
+    },
+    {
+      "id": "ML0006",
+      "first_name": "莉子",
+      "last_name": "小林",
+      "full_name": "小林 莉子",
+      "is_fraud": true,
+      "fraud_type": "money_laundering",
+      "created_at": "2025-09-08 06:03:09"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "AC0001_1",
+      "customer_id": "C0001",
+      "bank": "三菱UFJ銀行",
+      "account_type": "普通",
+      "balance": 706294.0,
+      "credit_limit": 397236.0,
+      "opened_at": "2025-12-13 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0001_2",
+      "customer_id": "C0001",
+      "bank": "みずほ銀行",
+      "account_type": "定期",
+      "balance": 2115390.0,
+      "credit_limit": 186412.0,
+      "opened_at": "2025-06-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0002_1",
+      "customer_id": "C0002",
+      "bank": "みずほ銀行",
+      "account_type": "普通",
+      "balance": 3493716.0,
+      "credit_limit": 1086726.0,
+      "opened_at": "2025-05-27 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0002_2",
+      "customer_id": "C0002",
+      "bank": "三菱UFJ銀行",
+      "account_type": "当座",
+      "balance": 520029.0,
+      "credit_limit": 1201789.0,
+      "opened_at": "2025-09-08 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0003_1",
+      "customer_id": "C0003",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 2890987.0,
+      "credit_limit": 2143258.0,
+      "opened_at": "2025-04-01 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0003_2",
+      "customer_id": "C0003",
+      "bank": "三菱UFJ銀行",
+      "account_type": "当座",
+      "balance": 4926255.0,
+      "credit_limit": 2580421.0,
+      "opened_at": "2025-04-29 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0004_1",
+      "customer_id": "C0004",
+      "bank": "みずほ銀行",
+      "account_type": "定期",
+      "balance": 3178542.0,
+      "credit_limit": 1649006.0,
+      "opened_at": "2025-07-12 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0004_2",
+      "customer_id": "C0004",
+      "bank": "三菱UFJ銀行",
+      "account_type": "当座",
+      "balance": 1903483.0,
+      "credit_limit": 2969618.0,
+      "opened_at": "2026-01-30 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0005_1",
+      "customer_id": "C0005",
+      "bank": "三菱UFJ銀行",
+      "account_type": "定期",
+      "balance": 4383074.0,
+      "credit_limit": 1012566.0,
+      "opened_at": "2026-02-07 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0006_1",
+      "customer_id": "C0006",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 4490136.0,
+      "credit_limit": 1258261.0,
+      "opened_at": "2025-06-29 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0006_2",
+      "customer_id": "C0006",
+      "bank": "三菱UFJ銀行",
+      "account_type": "定期",
+      "balance": 2472644.0,
+      "credit_limit": 2291768.0,
+      "opened_at": "2025-05-04 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0007_1",
+      "customer_id": "C0007",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 3404614.0,
+      "credit_limit": 432200.0,
+      "opened_at": "2025-12-08 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0007_2",
+      "customer_id": "C0007",
+      "bank": "三井住友銀行",
+      "account_type": "定期",
+      "balance": 1707476.0,
+      "credit_limit": 951150.0,
+      "opened_at": "2025-05-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0008_1",
+      "customer_id": "C0008",
+      "bank": "三菱UFJ銀行",
+      "account_type": "当座",
+      "balance": 3814929.0,
+      "credit_limit": 1664199.0,
+      "opened_at": "2025-12-05 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0009_1",
+      "customer_id": "C0009",
+      "bank": "みずほ銀行",
+      "account_type": "定期",
+      "balance": 2435092.0,
+      "credit_limit": 300716.0,
+      "opened_at": "2025-12-06 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0010_1",
+      "customer_id": "C0010",
+      "bank": "りそな銀行",
+      "account_type": "定期",
+      "balance": 3252892.0,
+      "credit_limit": 1370490.0,
+      "opened_at": "2025-11-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0010_2",
+      "customer_id": "C0010",
+      "bank": "りそな銀行",
+      "account_type": "普通",
+      "balance": 1247049.0,
+      "credit_limit": 285675.0,
+      "opened_at": "2025-03-19 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0011_1",
+      "customer_id": "C0011",
+      "bank": "みずほ銀行",
+      "account_type": "定期",
+      "balance": 1197643.0,
+      "credit_limit": 2040036.0,
+      "opened_at": "2025-06-26 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0011_2",
+      "customer_id": "C0011",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 3619529.0,
+      "credit_limit": 2658911.0,
+      "opened_at": "2025-12-29 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0012_1",
+      "customer_id": "C0012",
+      "bank": "りそな銀行",
+      "account_type": "当座",
+      "balance": 4320545.0,
+      "credit_limit": 257096.0,
+      "opened_at": "2026-02-06 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0012_2",
+      "customer_id": "C0012",
+      "bank": "みずほ銀行",
+      "account_type": "普通",
+      "balance": 2019080.0,
+      "credit_limit": 1083978.0,
+      "opened_at": "2025-05-03 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0013_1",
+      "customer_id": "C0013",
+      "bank": "みずほ銀行",
+      "account_type": "当座",
+      "balance": 4042031.0,
+      "credit_limit": 2582304.0,
+      "opened_at": "2025-04-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0014_1",
+      "customer_id": "C0014",
+      "bank": "みずほ銀行",
+      "account_type": "普通",
+      "balance": 1901076.0,
+      "credit_limit": 2957396.0,
+      "opened_at": "2025-07-22 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0014_2",
+      "customer_id": "C0014",
+      "bank": "りそな銀行",
+      "account_type": "当座",
+      "balance": 2120807.0,
+      "credit_limit": 2876221.0,
+      "opened_at": "2025-12-18 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0015_1",
+      "customer_id": "C0015",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 2519223.0,
+      "credit_limit": 2572888.0,
+      "opened_at": "2025-05-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0016_1",
+      "customer_id": "C0016",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 2898806.0,
+      "credit_limit": 215251.0,
+      "opened_at": "2025-04-19 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0017_1",
+      "customer_id": "C0017",
+      "bank": "三井住友銀行",
+      "account_type": "当座",
+      "balance": 1587724.0,
+      "credit_limit": 2280407.0,
+      "opened_at": "2025-04-15 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0018_1",
+      "customer_id": "C0018",
+      "bank": "三井住友銀行",
+      "account_type": "当座",
+      "balance": 797157.0,
+      "credit_limit": 2517860.0,
+      "opened_at": "2025-08-10 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0019_1",
+      "customer_id": "C0019",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 1369018.0,
+      "credit_limit": 1854006.0,
+      "opened_at": "2025-08-31 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0020_1",
+      "customer_id": "C0020",
+      "bank": "みずほ銀行",
+      "account_type": "普通",
+      "balance": 1674447.0,
+      "credit_limit": 479377.0,
+      "opened_at": "2025-07-21 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0020_2",
+      "customer_id": "C0020",
+      "bank": "三菱UFJ銀行",
+      "account_type": "定期",
+      "balance": 2214759.0,
+      "credit_limit": 2146436.0,
+      "opened_at": "2025-12-21 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0021_1",
+      "customer_id": "C0021",
+      "bank": "りそな銀行",
+      "account_type": "普通",
+      "balance": 218726.0,
+      "credit_limit": 1157489.0,
+      "opened_at": "2025-03-29 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0022_1",
+      "customer_id": "C0022",
+      "bank": "三菱UFJ銀行",
+      "account_type": "普通",
+      "balance": 4408267.0,
+      "credit_limit": 171880.0,
+      "opened_at": "2025-08-26 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0023_1",
+      "customer_id": "C0023",
+      "bank": "三井住友銀行",
+      "account_type": "当座",
+      "balance": 4104477.0,
+      "credit_limit": 2626837.0,
+      "opened_at": "2025-07-01 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0023_2",
+      "customer_id": "C0023",
+      "bank": "みずほ銀行",
+      "account_type": "定期",
+      "balance": 973718.0,
+      "credit_limit": 1051960.0,
+      "opened_at": "2025-04-13 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0024_1",
+      "customer_id": "C0024",
+      "bank": "みずほ銀行",
+      "account_type": "普通",
+      "balance": 2986891.0,
+      "credit_limit": 1102493.0,
+      "opened_at": "2025-08-16 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0024_2",
+      "customer_id": "C0024",
+      "bank": "りそな銀行",
+      "account_type": "定期",
+      "balance": 4921337.0,
+      "credit_limit": 435373.0,
+      "opened_at": "2025-12-29 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0025_1",
+      "customer_id": "C0025",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 3320304.0,
+      "credit_limit": 461413.0,
+      "opened_at": "2025-08-09 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0025_2",
+      "customer_id": "C0025",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 3337796.0,
+      "credit_limit": 1045930.0,
+      "opened_at": "2025-08-07 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0026_1",
+      "customer_id": "C0026",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 1526336.0,
+      "credit_limit": 709530.0,
+      "opened_at": "2025-12-30 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0026_2",
+      "customer_id": "C0026",
+      "bank": "ゆうちょ銀行",
+      "account_type": "定期",
+      "balance": 1618024.0,
+      "credit_limit": 1381179.0,
+      "opened_at": "2025-06-26 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0027_1",
+      "customer_id": "C0027",
+      "bank": "三菱UFJ銀行",
+      "account_type": "普通",
+      "balance": 745296.0,
+      "credit_limit": 234020.0,
+      "opened_at": "2025-11-07 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0027_2",
+      "customer_id": "C0027",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 2282527.0,
+      "credit_limit": 2669797.0,
+      "opened_at": "2025-12-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0028_1",
+      "customer_id": "C0028",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 260590.0,
+      "credit_limit": 822675.0,
+      "opened_at": "2025-05-10 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0029_1",
+      "customer_id": "C0029",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 4487068.0,
+      "credit_limit": 2256601.0,
+      "opened_at": "2025-11-07 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0029_2",
+      "customer_id": "C0029",
+      "bank": "りそな銀行",
+      "account_type": "当座",
+      "balance": 3761366.0,
+      "credit_limit": 2535602.0,
+      "opened_at": "2025-07-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0030_1",
+      "customer_id": "C0030",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 700487.0,
+      "credit_limit": 770658.0,
+      "opened_at": "2025-05-26 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0030_2",
+      "customer_id": "C0030",
+      "bank": "三菱UFJ銀行",
+      "account_type": "普通",
+      "balance": 2080191.0,
+      "credit_limit": 1059556.0,
+      "opened_at": "2025-11-02 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0031_1",
+      "customer_id": "C0031",
+      "bank": "三井住友銀行",
+      "account_type": "当座",
+      "balance": 3769841.0,
+      "credit_limit": 2574999.0,
+      "opened_at": "2025-10-09 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0032_1",
+      "customer_id": "C0032",
+      "bank": "りそな銀行",
+      "account_type": "定期",
+      "balance": 833573.0,
+      "credit_limit": 1455431.0,
+      "opened_at": "2025-05-13 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0032_2",
+      "customer_id": "C0032",
+      "bank": "ゆうちょ銀行",
+      "account_type": "定期",
+      "balance": 144563.0,
+      "credit_limit": 1242659.0,
+      "opened_at": "2025-12-22 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0033_1",
+      "customer_id": "C0033",
+      "bank": "りそな銀行",
+      "account_type": "当座",
+      "balance": 1694128.0,
+      "credit_limit": 2650956.0,
+      "opened_at": "2025-07-29 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0034_1",
+      "customer_id": "C0034",
+      "bank": "みずほ銀行",
+      "account_type": "普通",
+      "balance": 4748563.0,
+      "credit_limit": 678146.0,
+      "opened_at": "2025-03-19 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0035_1",
+      "customer_id": "C0035",
+      "bank": "三井住友銀行",
+      "account_type": "普通",
+      "balance": 3033405.0,
+      "credit_limit": 2894831.0,
+      "opened_at": "2025-05-06 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0035_2",
+      "customer_id": "C0035",
+      "bank": "三菱UFJ銀行",
+      "account_type": "当座",
+      "balance": 549413.0,
+      "credit_limit": 174467.0,
+      "opened_at": "2025-08-15 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0036_1",
+      "customer_id": "C0036",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 1742547.0,
+      "credit_limit": 1342296.0,
+      "opened_at": "2025-09-14 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0037_1",
+      "customer_id": "C0037",
+      "bank": "三菱UFJ銀行",
+      "account_type": "当座",
+      "balance": 888923.0,
+      "credit_limit": 1613066.0,
+      "opened_at": "2026-02-05 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0037_2",
+      "customer_id": "C0037",
+      "bank": "三井住友銀行",
+      "account_type": "定期",
+      "balance": 4042914.0,
+      "credit_limit": 1660701.0,
+      "opened_at": "2025-11-11 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0038_1",
+      "customer_id": "C0038",
+      "bank": "ゆうちょ銀行",
+      "account_type": "定期",
+      "balance": 3344260.0,
+      "credit_limit": 1075550.0,
+      "opened_at": "2025-11-17 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0038_2",
+      "customer_id": "C0038",
+      "bank": "三井住友銀行",
+      "account_type": "普通",
+      "balance": 2442874.0,
+      "credit_limit": 1128992.0,
+      "opened_at": "2025-07-19 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0039_1",
+      "customer_id": "C0039",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 3456141.0,
+      "credit_limit": 1973118.0,
+      "opened_at": "2025-11-15 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0039_2",
+      "customer_id": "C0039",
+      "bank": "りそな銀行",
+      "account_type": "普通",
+      "balance": 474336.0,
+      "credit_limit": 742630.0,
+      "opened_at": "2025-07-11 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0040_1",
+      "customer_id": "C0040",
+      "bank": "りそな銀行",
+      "account_type": "当座",
+      "balance": 1540049.0,
+      "credit_limit": 768560.0,
+      "opened_at": "2025-06-15 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0040_2",
+      "customer_id": "C0040",
+      "bank": "三井住友銀行",
+      "account_type": "普通",
+      "balance": 3716977.0,
+      "credit_limit": 2857545.0,
+      "opened_at": "2025-06-11 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0041_1",
+      "customer_id": "C0041",
+      "bank": "三井住友銀行",
+      "account_type": "普通",
+      "balance": 1518315.0,
+      "credit_limit": 2153254.0,
+      "opened_at": "2025-05-12 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0042_1",
+      "customer_id": "C0042",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 2352291.0,
+      "credit_limit": 1377360.0,
+      "opened_at": "2025-06-11 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0043_1",
+      "customer_id": "C0043",
+      "bank": "三菱UFJ銀行",
+      "account_type": "普通",
+      "balance": 4057599.0,
+      "credit_limit": 2852464.0,
+      "opened_at": "2025-04-21 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0044_1",
+      "customer_id": "C0044",
+      "bank": "三井住友銀行",
+      "account_type": "定期",
+      "balance": 4950256.0,
+      "credit_limit": 985603.0,
+      "opened_at": "2026-01-20 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0044_2",
+      "customer_id": "C0044",
+      "bank": "みずほ銀行",
+      "account_type": "定期",
+      "balance": 4800943.0,
+      "credit_limit": 387777.0,
+      "opened_at": "2025-06-23 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0045_1",
+      "customer_id": "C0045",
+      "bank": "みずほ銀行",
+      "account_type": "当座",
+      "balance": 2258013.0,
+      "credit_limit": 1822052.0,
+      "opened_at": "2025-08-05 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0046_1",
+      "customer_id": "C0046",
+      "bank": "ゆうちょ銀行",
+      "account_type": "定期",
+      "balance": 4021489.0,
+      "credit_limit": 673676.0,
+      "opened_at": "2025-05-06 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0046_2",
+      "customer_id": "C0046",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 3241697.0,
+      "credit_limit": 2734393.0,
+      "opened_at": "2025-05-20 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0047_1",
+      "customer_id": "C0047",
+      "bank": "りそな銀行",
+      "account_type": "当座",
+      "balance": 2507356.0,
+      "credit_limit": 1532006.0,
+      "opened_at": "2025-04-19 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0047_2",
+      "customer_id": "C0047",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 4448220.0,
+      "credit_limit": 2230148.0,
+      "opened_at": "2026-01-12 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0048_1",
+      "customer_id": "C0048",
+      "bank": "三菱UFJ銀行",
+      "account_type": "当座",
+      "balance": 2599630.0,
+      "credit_limit": 1382465.0,
+      "opened_at": "2025-07-29 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0049_1",
+      "customer_id": "C0049",
+      "bank": "三菱UFJ銀行",
+      "account_type": "当座",
+      "balance": 2064109.0,
+      "credit_limit": 1536860.0,
+      "opened_at": "2025-09-30 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AC0050_1",
+      "customer_id": "C0050",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 2072105.0,
+      "credit_limit": 643989.0,
+      "opened_at": "2025-09-10 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0001_1",
+      "customer_id": "FR0001",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 1699509.0,
+      "credit_limit": 893027.0,
+      "opened_at": "2025-05-10 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0001_2",
+      "customer_id": "FR0001",
+      "bank": "ゆうちょ銀行",
+      "account_type": "クレジット",
+      "balance": 1933692.0,
+      "credit_limit": 2697705.0,
+      "opened_at": "2025-09-27 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0002_1",
+      "customer_id": "FR0002",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 1034967.0,
+      "credit_limit": 2805769.0,
+      "opened_at": "2025-07-26 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0002_2",
+      "customer_id": "FR0002",
+      "bank": "ゆうちょ銀行",
+      "account_type": "クレジット",
+      "balance": 843182.0,
+      "credit_limit": 1801808.0,
+      "opened_at": "2025-07-11 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0003_1",
+      "customer_id": "FR0003",
+      "bank": "三菱UFJ銀行",
+      "account_type": "普通",
+      "balance": 2202980.0,
+      "credit_limit": 2897104.0,
+      "opened_at": "2025-05-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0003_2",
+      "customer_id": "FR0003",
+      "bank": "りそな銀行",
+      "account_type": "クレジット",
+      "balance": 1517269.0,
+      "credit_limit": 1986562.0,
+      "opened_at": "2025-08-03 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0004_1",
+      "customer_id": "FR0004",
+      "bank": "みずほ銀行",
+      "account_type": "普通",
+      "balance": 2834807.0,
+      "credit_limit": 2385086.0,
+      "opened_at": "2025-06-12 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0004_2",
+      "customer_id": "FR0004",
+      "bank": "三井住友銀行",
+      "account_type": "クレジット",
+      "balance": 2841522.0,
+      "credit_limit": 126875.0,
+      "opened_at": "2025-12-24 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0005_1",
+      "customer_id": "FR0005",
+      "bank": "りそな銀行",
+      "account_type": "普通",
+      "balance": 1326710.0,
+      "credit_limit": 846068.0,
+      "opened_at": "2025-06-12 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0005_2",
+      "customer_id": "FR0005",
+      "bank": "三井住友銀行",
+      "account_type": "クレジット",
+      "balance": 535210.0,
+      "credit_limit": 1746566.0,
+      "opened_at": "2025-06-15 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0006_1",
+      "customer_id": "FR0006",
+      "bank": "りそな銀行",
+      "account_type": "普通",
+      "balance": 2954213.0,
+      "credit_limit": 2813894.0,
+      "opened_at": "2025-03-12 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0006_2",
+      "customer_id": "FR0006",
+      "bank": "三菱UFJ銀行",
+      "account_type": "クレジット",
+      "balance": 1151963.0,
+      "credit_limit": 2285894.0,
+      "opened_at": "2025-08-24 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0007_1",
+      "customer_id": "FR0007",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 1513542.0,
+      "credit_limit": 2332539.0,
+      "opened_at": "2025-05-08 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0007_2",
+      "customer_id": "FR0007",
+      "bank": "三井住友銀行",
+      "account_type": "クレジット",
+      "balance": 2096778.0,
+      "credit_limit": 1882414.0,
+      "opened_at": "2025-06-29 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0008_1",
+      "customer_id": "FR0008",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 2404649.0,
+      "credit_limit": 1623969.0,
+      "opened_at": "2025-12-04 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AFR0008_2",
+      "customer_id": "FR0008",
+      "bank": "みずほ銀行",
+      "account_type": "クレジット",
+      "balance": 2259415.0,
+      "credit_limit": 425405.0,
+      "opened_at": "2025-12-14 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AML0001_1",
+      "customer_id": "ML0001",
+      "bank": "みずほ銀行",
+      "account_type": "定期",
+      "balance": 4321783.0,
+      "credit_limit": 2249632.0,
+      "opened_at": "2025-03-17 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AML0002_1",
+      "customer_id": "ML0002",
+      "bank": "ゆうちょ銀行",
+      "account_type": "普通",
+      "balance": 2501514.0,
+      "credit_limit": 1998363.0,
+      "opened_at": "2025-08-28 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AML0003_1",
+      "customer_id": "ML0003",
+      "bank": "三菱UFJ銀行",
+      "account_type": "定期",
+      "balance": 2737266.0,
+      "credit_limit": 633739.0,
+      "opened_at": "2025-12-11 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AML0004_1",
+      "customer_id": "ML0004",
+      "bank": "りそな銀行",
+      "account_type": "普通",
+      "balance": 4214298.0,
+      "credit_limit": 771157.0,
+      "opened_at": "2025-05-25 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AML0005_1",
+      "customer_id": "ML0005",
+      "bank": "ゆうちょ銀行",
+      "account_type": "当座",
+      "balance": 3299829.0,
+      "credit_limit": 145622.0,
+      "opened_at": "2025-12-06 06:03:09",
+      "status": "active"
+    },
+    {
+      "id": "AML0006_1",
+      "customer_id": "ML0006",
+      "bank": "三井住友銀行",
+      "account_type": "普通",
+      "balance": 2516058.0,
+      "credit_limit": 2123791.0,
+      "opened_at": "2025-10-15 06:03:09",
+      "status": "active"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "11aceee9",
+      "from_account": "AC0024_2",
+      "to_account": "AC0037_1",
+      "amount": 147547.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-12 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e083b9ef",
+      "from_account": "AC0020_2",
+      "to_account": "AC0012_2",
+      "amount": 16230.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ee5278a5",
+      "from_account": "AC0038_2",
+      "to_account": "AC0010_1",
+      "amount": 34519.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-15 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "bf220c39",
+      "from_account": "AC0042_1",
+      "to_account": "AC0023_2",
+      "amount": 14469.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "22271701",
+      "from_account": "AC0021_1",
+      "to_account": "AC0038_1",
+      "amount": 27283.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "bb3c67ac",
+      "from_account": "AC0042_1",
+      "to_account": "AC0011_1",
+      "amount": 80362.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "290fc2a1",
+      "from_account": "AC0028_1",
+      "to_account": "AC0041_1",
+      "amount": 789482.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7f5a6ed1",
+      "from_account": "AC0040_1",
+      "to_account": "AC0012_1",
+      "amount": 16869.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-20 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "fade5e7a",
+      "from_account": "AC0046_1",
+      "to_account": "AC0045_1",
+      "amount": 199.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "5afda19d",
+      "from_account": "AC0020_2",
+      "to_account": "AC0047_2",
+      "amount": 2720.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-30 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "962ec305",
+      "from_account": "AC0003_2",
+      "to_account": "AC0026_2",
+      "amount": 186506.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-26 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "1e5e9475",
+      "from_account": "AC0032_1",
+      "to_account": "AC0012_1",
+      "amount": 21753.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-11 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "05c92d09",
+      "from_account": "AC0049_1",
+      "to_account": "AC0027_2",
+      "amount": 15930.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "97a460fa",
+      "from_account": "AC0001_2",
+      "to_account": "AC0011_2",
+      "amount": 11260.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-28 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "5b7ce668",
+      "from_account": "AC0006_1",
+      "to_account": "AC0039_1",
+      "amount": 59022.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-26 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2ede29c5",
+      "from_account": "AC0032_2",
+      "to_account": "AC0006_2",
+      "amount": 97876.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "fb68d0f3",
+      "from_account": "AC0040_1",
+      "to_account": "AC0045_1",
+      "amount": 1000000,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "47976aac",
+      "from_account": "AC0007_1",
+      "to_account": "AC0036_1",
+      "amount": 39470.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-30 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "fe6afa93",
+      "from_account": "AC0025_2",
+      "to_account": "AC0002_2",
+      "amount": 9409.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-27 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ced39d9e",
+      "from_account": "AC0021_1",
+      "to_account": "AC0044_1",
+      "amount": 10816.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-01 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "5b42cb90",
+      "from_account": "AC0013_1",
+      "to_account": "AC0014_1",
+      "amount": 33050.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "14b995e0",
+      "from_account": "AC0011_2",
+      "to_account": "AC0020_1",
+      "amount": 19264.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-10 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e5ef27b5",
+      "from_account": "AC0001_2",
+      "to_account": "AC0038_2",
+      "amount": 4553.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "5bf19e1e",
+      "from_account": "AC0049_1",
+      "to_account": "AC0025_2",
+      "amount": 40988.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-10 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c8f028cb",
+      "from_account": "AC0038_1",
+      "to_account": "AC0025_2",
+      "amount": 6261.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-08 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "bdf59615",
+      "from_account": "AC0008_1",
+      "to_account": "AC0020_2",
+      "amount": 13681.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-15 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "afd59815",
+      "from_account": "AC0025_1",
+      "to_account": "AC0002_1",
+      "amount": 5785.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "33b2743e",
+      "from_account": "AC0004_1",
+      "to_account": "AC0040_2",
+      "amount": 55362.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "1624e8ef",
+      "from_account": "AC0019_1",
+      "to_account": "AC0015_1",
+      "amount": 57838.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "08f3e275",
+      "from_account": "AC0011_1",
+      "to_account": "AC0007_2",
+      "amount": 414671.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-17 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "4a3b1377",
+      "from_account": "AC0037_1",
+      "to_account": "AC0003_1",
+      "amount": 47339.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-20 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "10a24a00",
+      "from_account": "AC0025_1",
+      "to_account": "AC0027_1",
+      "amount": 47692.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7d2a1c45",
+      "from_account": "AC0045_1",
+      "to_account": "AC0030_1",
+      "amount": 55143.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-30 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b93321f1",
+      "from_account": "AC0022_1",
+      "to_account": "AC0039_2",
+      "amount": 121336.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2e5894c2",
+      "from_account": "AC0009_1",
+      "to_account": "AC0038_2",
+      "amount": 4230.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-10 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "dd642df1",
+      "from_account": "AC0023_1",
+      "to_account": "AC0044_2",
+      "amount": 4750.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "1ae8c8a6",
+      "from_account": "AC0023_1",
+      "to_account": "AC0048_1",
+      "amount": 9443.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "4e2e3be9",
+      "from_account": "AC0008_1",
+      "to_account": "AC0020_1",
+      "amount": 18162.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "45a26dfd",
+      "from_account": "AC0027_1",
+      "to_account": "AC0019_1",
+      "amount": 62450.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "5a32944c",
+      "from_account": "AC0025_2",
+      "to_account": "AC0034_1",
+      "amount": 6057.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-15 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9cf6ebef",
+      "from_account": "AC0011_1",
+      "to_account": "AC0032_1",
+      "amount": 15336.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-08 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e29f1521",
+      "from_account": "AC0045_1",
+      "to_account": "AC0035_1",
+      "amount": 50114.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "82a1e78b",
+      "from_account": "AC0007_2",
+      "to_account": "AC0040_1",
+      "amount": 1000000,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-13 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "85b74a34",
+      "from_account": "AC0003_1",
+      "to_account": "AC0030_2",
+      "amount": 5942.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-08 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "927a70f8",
+      "from_account": "AC0030_1",
+      "to_account": "AC0007_2",
+      "amount": 155767.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-01 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "96501744",
+      "from_account": "AC0029_2",
+      "to_account": "AC0004_2",
+      "amount": 15938.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "a1f4aacb",
+      "from_account": "AC0038_1",
+      "to_account": "AC0007_1",
+      "amount": 70899.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2b29d938",
+      "from_account": "AC0002_1",
+      "to_account": "AC0004_1",
+      "amount": 58433.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c43634e7",
+      "from_account": "AC0047_1",
+      "to_account": "AC0017_1",
+      "amount": 8424.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3cc5469d",
+      "from_account": "AC0027_2",
+      "to_account": "AC0011_2",
+      "amount": 138475.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-13 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e70d98c6",
+      "from_account": "AC0011_2",
+      "to_account": "AC0010_2",
+      "amount": 36813.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ee9847d9",
+      "from_account": "AC0002_2",
+      "to_account": "AC0010_2",
+      "amount": 8125.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "015a2564",
+      "from_account": "AC0023_1",
+      "to_account": "AC0004_1",
+      "amount": 4193.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d5b84820",
+      "from_account": "AC0005_1",
+      "to_account": "AC0039_1",
+      "amount": 17879.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "63c1bd52",
+      "from_account": "AC0008_1",
+      "to_account": "AC0037_2",
+      "amount": 26396.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-14 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d23994e8",
+      "from_account": "AC0043_1",
+      "to_account": "AC0025_2",
+      "amount": 1095.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-16 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "fd137d4b",
+      "from_account": "AC0039_2",
+      "to_account": "AC0033_1",
+      "amount": 17807.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c2b1a992",
+      "from_account": "AC0006_1",
+      "to_account": "AC0006_2",
+      "amount": 12868.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b03781c6",
+      "from_account": "AC0024_1",
+      "to_account": "AC0048_1",
+      "amount": 26487.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7a9deaa9",
+      "from_account": "AC0044_1",
+      "to_account": "AC0025_1",
+      "amount": 16287.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3f29e986",
+      "from_account": "AC0009_1",
+      "to_account": "AC0046_1",
+      "amount": 45431.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "bdcf5b86",
+      "from_account": "AC0020_1",
+      "to_account": "AC0034_1",
+      "amount": 10317.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "58277321",
+      "from_account": "AC0007_2",
+      "to_account": "AC0026_2",
+      "amount": 12547.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "a447b710",
+      "from_account": "AC0012_1",
+      "to_account": "AC0039_1",
+      "amount": 576406.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "84c8862c",
+      "from_account": "AC0004_2",
+      "to_account": "AC0049_1",
+      "amount": 321507.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ce15c190",
+      "from_account": "AC0010_1",
+      "to_account": "AC0034_1",
+      "amount": 7146.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-01 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "44dee98c",
+      "from_account": "AC0004_1",
+      "to_account": "AC0024_2",
+      "amount": 32811.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-20 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e6f3105f",
+      "from_account": "AC0041_1",
+      "to_account": "AC0018_1",
+      "amount": 3961.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "dc003863",
+      "from_account": "AC0029_1",
+      "to_account": "AC0046_2",
+      "amount": 5242.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-20 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "13d69545",
+      "from_account": "AC0019_1",
+      "to_account": "AC0035_2",
+      "amount": 183591.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-01 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "5c46c41a",
+      "from_account": "AC0046_2",
+      "to_account": "AC0002_2",
+      "amount": 49996.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "98ceb0eb",
+      "from_account": "AC0023_2",
+      "to_account": "AC0002_2",
+      "amount": 1386.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-17 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "594b68bc",
+      "from_account": "AC0028_1",
+      "to_account": "AC0029_1",
+      "amount": 29284.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-27 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "29453e43",
+      "from_account": "AC0002_2",
+      "to_account": "AC0007_1",
+      "amount": 49361.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9ac6db1b",
+      "from_account": "AC0038_1",
+      "to_account": "AC0028_1",
+      "amount": 6120.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-19 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2bac802f",
+      "from_account": "AC0047_1",
+      "to_account": "AC0050_1",
+      "amount": 2193.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "91842723",
+      "from_account": "AC0006_2",
+      "to_account": "AC0023_2",
+      "amount": 17083.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7dc1b280",
+      "from_account": "AC0037_1",
+      "to_account": "AC0035_1",
+      "amount": 2035.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "8840a657",
+      "from_account": "AC0029_1",
+      "to_account": "AC0036_1",
+      "amount": 981.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "5db36805",
+      "from_account": "AC0040_1",
+      "to_account": "AC0044_1",
+      "amount": 34563.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-28 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "33e71177",
+      "from_account": "AC0050_1",
+      "to_account": "AC0004_2",
+      "amount": 9309.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-10 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "a393ca6c",
+      "from_account": "AC0025_1",
+      "to_account": "AC0027_1",
+      "amount": 3148.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c860a40c",
+      "from_account": "AC0014_1",
+      "to_account": "AC0010_2",
+      "amount": 7783.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-11 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "dedd0eca",
+      "from_account": "AC0046_2",
+      "to_account": "AC0029_2",
+      "amount": 34787.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ae8eb301",
+      "from_account": "AC0035_1",
+      "to_account": "AC0025_1",
+      "amount": 2276.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-26 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f76fc008",
+      "from_account": "AC0038_1",
+      "to_account": "AC0030_1",
+      "amount": 4418.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-14 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d8e1d2da",
+      "from_account": "AC0006_2",
+      "to_account": "AC0032_2",
+      "amount": 859.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "60f8aa83",
+      "from_account": "AC0042_1",
+      "to_account": "AC0009_1",
+      "amount": 24287.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e8aa700d",
+      "from_account": "AC0029_1",
+      "to_account": "AC0011_2",
+      "amount": 9946.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2fbb647e",
+      "from_account": "AC0014_1",
+      "to_account": "AC0012_1",
+      "amount": 153855.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2a915d98",
+      "from_account": "AC0040_2",
+      "to_account": "AC0038_2",
+      "amount": 336645.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "1d184c46",
+      "from_account": "AC0047_1",
+      "to_account": "AC0027_1",
+      "amount": 272221.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-28 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "66d9ff97",
+      "from_account": "AC0037_1",
+      "to_account": "AC0005_1",
+      "amount": 17730.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-13 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "dfcd4f4e",
+      "from_account": "AC0049_1",
+      "to_account": "AC0004_2",
+      "amount": 14596.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b4e26942",
+      "from_account": "AC0037_2",
+      "to_account": "AC0003_1",
+      "amount": 236757.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-11 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "127ae68d",
+      "from_account": "AC0032_1",
+      "to_account": "AC0038_2",
+      "amount": 1000000,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-14 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "263ab713",
+      "from_account": "AC0037_2",
+      "to_account": "AC0047_2",
+      "amount": 39179.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "413b0eb1",
+      "from_account": "AC0041_1",
+      "to_account": "AC0012_1",
+      "amount": 187886.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "be320afc",
+      "from_account": "AC0006_2",
+      "to_account": "AC0041_1",
+      "amount": 32576.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9e4627cf",
+      "from_account": "AC0037_1",
+      "to_account": "AC0044_1",
+      "amount": 23614.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e0c9664d",
+      "from_account": "AC0024_2",
+      "to_account": "AC0032_1",
+      "amount": 15447.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-23 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d30e19cd",
+      "from_account": "AC0004_1",
+      "to_account": "AC0027_2",
+      "amount": 41824.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "66edf408",
+      "from_account": "AC0012_1",
+      "to_account": "AC0027_2",
+      "amount": 104270.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "06ef9366",
+      "from_account": "AC0032_2",
+      "to_account": "AC0010_2",
+      "amount": 1000000,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-17 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c5c19709",
+      "from_account": "AC0046_2",
+      "to_account": "AC0031_1",
+      "amount": 38172.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f397cbaf",
+      "from_account": "AC0044_1",
+      "to_account": "AC0007_1",
+      "amount": 42264.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "741cb106",
+      "from_account": "AC0002_1",
+      "to_account": "AC0030_1",
+      "amount": 3860.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3b3a9618",
+      "from_account": "AC0019_1",
+      "to_account": "AC0011_1",
+      "amount": 6242.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7c344830",
+      "from_account": "AC0041_1",
+      "to_account": "AC0045_1",
+      "amount": 3665.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-26 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "0a28e52a",
+      "from_account": "AC0010_2",
+      "to_account": "AC0050_1",
+      "amount": 15083.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "50e2cabe",
+      "from_account": "AC0013_1",
+      "to_account": "AC0037_1",
+      "amount": 3473.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-08 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2fa260ed",
+      "from_account": "AC0037_1",
+      "to_account": "AC0024_2",
+      "amount": 444212.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "33af8178",
+      "from_account": "AC0044_2",
+      "to_account": "AC0020_2",
+      "amount": 1699.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "0e47229a",
+      "from_account": "AC0015_1",
+      "to_account": "AC0030_2",
+      "amount": 64094.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f644fe82",
+      "from_account": "AC0038_2",
+      "to_account": "AC0024_2",
+      "amount": 92945.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f823e54f",
+      "from_account": "AC0012_2",
+      "to_account": "AC0016_1",
+      "amount": 54163.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-10 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ba7721ce",
+      "from_account": "AC0004_1",
+      "to_account": "AC0039_2",
+      "amount": 191218.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "be7106d1",
+      "from_account": "AC0043_1",
+      "to_account": "AC0010_1",
+      "amount": 2133.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-12 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9f30e055",
+      "from_account": "AC0037_2",
+      "to_account": "AC0042_1",
+      "amount": 4389.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2d1498e7",
+      "from_account": "AC0037_2",
+      "to_account": "AC0029_1",
+      "amount": 146272.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-28 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "fd1c3a9b",
+      "from_account": "AC0041_1",
+      "to_account": "AC0030_2",
+      "amount": 15816.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "da56a3fb",
+      "from_account": "AC0027_2",
+      "to_account": "AC0011_2",
+      "amount": 5957.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "024983dc",
+      "from_account": "AC0011_1",
+      "to_account": "AC0039_1",
+      "amount": 19284.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-19 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "40ba0820",
+      "from_account": "AC0002_1",
+      "to_account": "AC0022_1",
+      "amount": 9318.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "065f9762",
+      "from_account": "AC0044_1",
+      "to_account": "AC0035_2",
+      "amount": 5402.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-16 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "78b53795",
+      "from_account": "AC0010_1",
+      "to_account": "AC0004_1",
+      "amount": 3414.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-26 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "813ef2a6",
+      "from_account": "AC0038_1",
+      "to_account": "AC0005_1",
+      "amount": 28370.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-12 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c359c1b0",
+      "from_account": "AC0047_2",
+      "to_account": "AC0020_2",
+      "amount": 48703.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ed16ab5a",
+      "from_account": "AC0029_2",
+      "to_account": "AC0020_2",
+      "amount": 27550.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c81a752d",
+      "from_account": "AC0006_2",
+      "to_account": "AC0044_1",
+      "amount": 25238.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-11 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "611d4ce7",
+      "from_account": "AC0046_1",
+      "to_account": "AC0002_1",
+      "amount": 12939.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-28 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "305e1f42",
+      "from_account": "AC0032_1",
+      "to_account": "AC0030_2",
+      "amount": 68402.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "4599fa9c",
+      "from_account": "AC0008_1",
+      "to_account": "AC0048_1",
+      "amount": 54541.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-14 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "6742d146",
+      "from_account": "AC0029_2",
+      "to_account": "AC0045_1",
+      "amount": 6884.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d5a52b94",
+      "from_account": "AC0038_2",
+      "to_account": "AC0039_2",
+      "amount": 133034.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-17 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "568ff36c",
+      "from_account": "AC0038_1",
+      "to_account": "AC0003_1",
+      "amount": 12634.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9b322907",
+      "from_account": "AC0003_2",
+      "to_account": "AC0026_2",
+      "amount": 219956.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-16 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "440a145a",
+      "from_account": "AC0039_1",
+      "to_account": "AC0022_1",
+      "amount": 407.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-15 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "068183aa",
+      "from_account": "AC0027_2",
+      "to_account": "AC0023_2",
+      "amount": 4774.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-29 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "898d89a5",
+      "from_account": "AC0037_1",
+      "to_account": "AC0032_1",
+      "amount": 13235.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "060205b1",
+      "from_account": "AC0040_2",
+      "to_account": "AC0030_2",
+      "amount": 213483.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-19 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "a6d1e87f",
+      "from_account": "AC0035_2",
+      "to_account": "AC0006_2",
+      "amount": 6875.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "35f6f993",
+      "from_account": "AC0006_2",
+      "to_account": "AC0027_1",
+      "amount": 40019.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "4a84029c",
+      "from_account": "AC0035_2",
+      "to_account": "AC0013_1",
+      "amount": 46773.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-14 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "84c2c629",
+      "from_account": "AC0029_2",
+      "to_account": "AC0036_1",
+      "amount": 38399.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7f1981ac",
+      "from_account": "AC0012_2",
+      "to_account": "AC0002_2",
+      "amount": 2117.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "cc41f647",
+      "from_account": "AC0003_1",
+      "to_account": "AC0010_2",
+      "amount": 12615.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-19 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "93d9e499",
+      "from_account": "AC0003_1",
+      "to_account": "AC0012_1",
+      "amount": 5485.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-20 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "a51b3cfc",
+      "from_account": "AC0011_1",
+      "to_account": "AC0044_1",
+      "amount": 13368.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-13 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "687dd626",
+      "from_account": "AC0021_1",
+      "to_account": "AC0009_1",
+      "amount": 37353.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "43d64667",
+      "from_account": "AC0023_1",
+      "to_account": "AC0037_2",
+      "amount": 3320.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "abd029b4",
+      "from_account": "AC0040_1",
+      "to_account": "AC0016_1",
+      "amount": 6516.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "2ba3096f",
+      "from_account": "AC0007_1",
+      "to_account": "AC0026_2",
+      "amount": 97437.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-17 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "79804e40",
+      "from_account": "AC0045_1",
+      "to_account": "AC0025_1",
+      "amount": 122710.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-12 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b458c15d",
+      "from_account": "AC0019_1",
+      "to_account": "AC0010_1",
+      "amount": 5774.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ca0c0f09",
+      "from_account": "AC0046_1",
+      "to_account": "AC0047_2",
+      "amount": 3952.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-17 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "962d60d4",
+      "from_account": "AC0010_2",
+      "to_account": "AC0007_1",
+      "amount": 3440.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-08 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f304e3ee",
+      "from_account": "AC0044_1",
+      "to_account": "AC0034_1",
+      "amount": 1000000,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9a0ae0e6",
+      "from_account": "AC0010_2",
+      "to_account": "AC0026_2",
+      "amount": 42870.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3146ef6a",
+      "from_account": "AC0043_1",
+      "to_account": "AC0029_1",
+      "amount": 30341.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "eead5209",
+      "from_account": "AC0036_1",
+      "to_account": "AC0041_1",
+      "amount": 7031.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-30 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "02c04592",
+      "from_account": "AC0012_2",
+      "to_account": "AC0027_1",
+      "amount": 93374.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-13 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "adb4f80b",
+      "from_account": "AC0024_2",
+      "to_account": "AC0006_2",
+      "amount": 3795.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-17 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "0ad789dd",
+      "from_account": "AC0024_1",
+      "to_account": "AC0010_2",
+      "amount": 50736.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-20 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "eae6d462",
+      "from_account": "AC0041_1",
+      "to_account": "AC0013_1",
+      "amount": 38691.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-30 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7a80a488",
+      "from_account": "AC0028_1",
+      "to_account": "AC0047_1",
+      "amount": 56864.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f269e05d",
+      "from_account": "AC0047_2",
+      "to_account": "AC0035_1",
+      "amount": 30134.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-27 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "229e8787",
+      "from_account": "AC0045_1",
+      "to_account": "AC0025_1",
+      "amount": 37169.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "80b26371",
+      "from_account": "AC0033_1",
+      "to_account": "AC0025_2",
+      "amount": 15004.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-29 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "45fb7142",
+      "from_account": "AC0037_1",
+      "to_account": "AC0035_1",
+      "amount": 20933.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9059c47e",
+      "from_account": "AC0011_2",
+      "to_account": "AC0026_2",
+      "amount": 86386.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f19e5bd4",
+      "from_account": "AC0033_1",
+      "to_account": "AC0010_2",
+      "amount": 87813.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "89eff2ea",
+      "from_account": "AC0026_2",
+      "to_account": "AC0020_2",
+      "amount": 19579.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "47b81794",
+      "from_account": "AC0011_2",
+      "to_account": "AC0007_2",
+      "amount": 110250.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-29 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "14fe99bc",
+      "from_account": "AC0027_1",
+      "to_account": "AC0047_2",
+      "amount": 44461.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-29 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "455aed7c",
+      "from_account": "AC0040_2",
+      "to_account": "AC0042_1",
+      "amount": 10871.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-10 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "283e56ea",
+      "from_account": "AC0002_1",
+      "to_account": "AC0007_1",
+      "amount": 223385.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-08 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "05f642bb",
+      "from_account": "AC0018_1",
+      "to_account": "AC0048_1",
+      "amount": 14784.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-10 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b4a4fc80",
+      "from_account": "AC0050_1",
+      "to_account": "AC0039_1",
+      "amount": 8471.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-29 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "06638c0c",
+      "from_account": "AC0030_1",
+      "to_account": "AC0003_2",
+      "amount": 12145.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e32b0492",
+      "from_account": "AC0030_1",
+      "to_account": "AC0046_1",
+      "amount": 9077.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b71f042e",
+      "from_account": "AC0046_1",
+      "to_account": "AC0024_1",
+      "amount": 203191.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "a69fd336",
+      "from_account": "AC0010_1",
+      "to_account": "AC0010_2",
+      "amount": 165554.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d60ee6cc",
+      "from_account": "AC0046_2",
+      "to_account": "AC0030_1",
+      "amount": 49969.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-12 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c3d6b3f6",
+      "from_account": "AC0033_1",
+      "to_account": "AC0041_1",
+      "amount": 363585.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-13 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "912d32e7",
+      "from_account": "AC0038_1",
+      "to_account": "AC0012_1",
+      "amount": 38730.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-19 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d0f967f1",
+      "from_account": "AC0026_2",
+      "to_account": "AC0012_2",
+      "amount": 10740.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-16 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d3258259",
+      "from_account": "AC0049_1",
+      "to_account": "AC0028_1",
+      "amount": 22889.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "27677aa7",
+      "from_account": "AC0047_1",
+      "to_account": "AC0025_2",
+      "amount": 20626.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-20 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "044b2cbb",
+      "from_account": "AC0009_1",
+      "to_account": "AC0035_1",
+      "amount": 63561.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3c9277f0",
+      "from_account": "AC0002_2",
+      "to_account": "AC0050_1",
+      "amount": 3024.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b174ff7d",
+      "from_account": "AC0047_2",
+      "to_account": "AC0020_1",
+      "amount": 86506.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-30 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "abc1103d",
+      "from_account": "AC0044_1",
+      "to_account": "AC0031_1",
+      "amount": 1288.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-13 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3e4374d9",
+      "from_account": "AC0047_2",
+      "to_account": "AC0009_1",
+      "amount": 5305.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-01-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e6c6850d",
+      "from_account": "AC0012_1",
+      "to_account": "AC0034_1",
+      "amount": 50585.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-25 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "91634d48",
+      "from_account": "AC0039_1",
+      "to_account": "AC0004_2",
+      "amount": 66181.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "09e0819c",
+      "from_account": "AC0027_1",
+      "to_account": "AC0039_2",
+      "amount": 24235.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2025-12-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "5a831817",
+      "from_account": "AC0038_1",
+      "to_account": "AC0044_2",
+      "amount": 11750.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "cd6fb60a",
+      "from_account": "AC0023_1",
+      "to_account": "AC0039_2",
+      "amount": 7700.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-02-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f22936e9",
+      "from_account": "AC0025_2",
+      "to_account": "AC0019_1",
+      "amount": 234372.0,
+      "type": "transfer",
+      "is_fraud": false,
+      "fraud_pattern": null,
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "6ae1819d",
+      "from_account": "AFR0008_2",
+      "to_account": "AFR0002_1",
+      "amount": 1807890.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-02-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c299c5d9",
+      "from_account": "AFR0001_2",
+      "to_account": "AFR0008_1",
+      "amount": 350694.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "aad25abd",
+      "from_account": "AFR0008_1",
+      "to_account": "AFR0001_2",
+      "amount": 1161715.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-03-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "85f457a4",
+      "from_account": "AFR0005_2",
+      "to_account": "AFR0001_1",
+      "amount": 852303.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2025-12-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "1822d2c1",
+      "from_account": "AFR0004_1",
+      "to_account": "AFR0002_1",
+      "amount": 186051.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-22 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "fa01078a",
+      "from_account": "AFR0002_1",
+      "to_account": "AFR0001_2",
+      "amount": 1875707.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2025-12-17 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "1cb44557",
+      "from_account": "AFR0008_2",
+      "to_account": "AFR0001_2",
+      "amount": 645472.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-01 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c0925430",
+      "from_account": "AFR0003_1",
+      "to_account": "AFR0007_2",
+      "amount": 811476.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-26 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "ceecad5d",
+      "from_account": "AFR0008_1",
+      "to_account": "AFR0007_1",
+      "amount": 813727.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "6333295e",
+      "from_account": "AFR0003_1",
+      "to_account": "AFR0006_2",
+      "amount": 325403.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-02-15 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e1c25bf0",
+      "from_account": "AFR0007_1",
+      "to_account": "AFR0003_1",
+      "amount": 1482930.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "909c225e",
+      "from_account": "AFR0001_1",
+      "to_account": "AFR0005_2",
+      "amount": 979707.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-02-16 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3104240a",
+      "from_account": "AFR0007_2",
+      "to_account": "AFR0007_1",
+      "amount": 1664385.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "cdaf1dae",
+      "from_account": "AFR0008_1",
+      "to_account": "AFR0006_2",
+      "amount": 394731.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "cee1d515",
+      "from_account": "AFR0002_2",
+      "to_account": "AFR0001_2",
+      "amount": 1638009.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-31 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "6887f012",
+      "from_account": "AFR0001_1",
+      "to_account": "AFR0004_2",
+      "amount": 491555.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2025-12-21 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "4d74a90b",
+      "from_account": "AFR0001_2",
+      "to_account": "AFR0008_1",
+      "amount": 1235791.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "397561b5",
+      "from_account": "AFR0001_2",
+      "to_account": "AFR0004_2",
+      "amount": 1507028.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-29 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "06e27f91",
+      "from_account": "AFR0008_1",
+      "to_account": "AFR0004_2",
+      "amount": 1125544.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2025-12-16 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "05ef7a2c",
+      "from_account": "AFR0003_1",
+      "to_account": "AFR0005_2",
+      "amount": 544907.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-02-20 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "da5ded28",
+      "from_account": "AFR0006_1",
+      "to_account": "AFR0004_2",
+      "amount": 673352.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2025-12-27 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3bbc1aff",
+      "from_account": "AFR0004_2",
+      "to_account": "AFR0007_2",
+      "amount": 670952.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2025-12-16 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9e9a580d",
+      "from_account": "AFR0003_2",
+      "to_account": "AFR0007_2",
+      "amount": 1156116.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2025-12-15 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "dfed6cee",
+      "from_account": "AFR0006_2",
+      "to_account": "AFR0007_1",
+      "amount": 1593029.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "fc9bd6ee",
+      "from_account": "AFR0007_2",
+      "to_account": "AFR0003_1",
+      "amount": 669788.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-01 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c53d9e5d",
+      "from_account": "AFR0008_2",
+      "to_account": "AFR0004_2",
+      "amount": 1713748.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-16 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b3e444c3",
+      "from_account": "AFR0003_1",
+      "to_account": "AFR0008_1",
+      "amount": 1838008.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-02-18 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "3bd33377",
+      "from_account": "AFR0007_2",
+      "to_account": "AFR0003_1",
+      "amount": 837996.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-10 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "595d81b2",
+      "from_account": "AFR0004_1",
+      "to_account": "AFR0006_1",
+      "amount": 1328741.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-02-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b6d99154",
+      "from_account": "AFR0006_2",
+      "to_account": "AFR0002_1",
+      "amount": 1117708.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fraud_ring",
+      "timestamp": "2026-01-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c6c66a6c",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0031_1",
+      "amount": 3694688.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "bust_out",
+      "timestamp": "2026-03-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "889fb502",
+      "from_account": "AFR0002_1",
+      "to_account": "AC0049_1",
+      "amount": 3897221.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "bust_out",
+      "timestamp": "2026-03-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7ca1af34",
+      "from_account": "AFR0003_2",
+      "to_account": "AC0001_2",
+      "amount": 1847231.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "bust_out",
+      "timestamp": "2026-03-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e544da58",
+      "from_account": "AFR0006_2",
+      "to_account": "AC0020_2",
+      "amount": 3208317.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "bust_out",
+      "timestamp": "2026-03-08 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "391ea5cd",
+      "from_account": "AFR0008_1",
+      "to_account": "AC0030_1",
+      "amount": 3051266.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "bust_out",
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "34e820f3",
+      "from_account": "AFR0008_2",
+      "to_account": "AC0039_1",
+      "amount": 4046516.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "bust_out",
+      "timestamp": "2026-03-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c363553a",
+      "from_account": "AML0001_1",
+      "to_account": "AML0002_1",
+      "amount": 5000000.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "layering",
+      "timestamp": "2026-02-26 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "7ae95b72",
+      "from_account": "AML0002_1",
+      "to_account": "AML0003_1",
+      "amount": 4750000.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "layering",
+      "timestamp": "2026-03-03 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "4f6c1e8c",
+      "from_account": "AML0003_1",
+      "to_account": "AML0004_1",
+      "amount": 4512500.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "layering",
+      "timestamp": "2026-03-08 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "56e24a12",
+      "from_account": "AML0004_1",
+      "to_account": "AML0005_1",
+      "amount": 4286875.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "layering",
+      "timestamp": "2026-02-27 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "8b2bdf2b",
+      "from_account": "AML0005_1",
+      "to_account": "AML0006_1",
+      "amount": 4072531.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "layering",
+      "timestamp": "2026-02-24 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "142c9267",
+      "from_account": "AML0001_1",
+      "to_account": "AML0004_1",
+      "amount": 94389.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "structuring",
+      "timestamp": "2026-03-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e3d66f48",
+      "from_account": "AML0001_1",
+      "to_account": "AML0003_1",
+      "amount": 84500.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "structuring",
+      "timestamp": "2026-03-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "f8748967",
+      "from_account": "AML0001_1",
+      "to_account": "AML0002_1",
+      "amount": 86079.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "structuring",
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "cb964fea",
+      "from_account": "AML0001_1",
+      "to_account": "AML0002_1",
+      "amount": 89551.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "structuring",
+      "timestamp": "2026-03-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "22adaad0",
+      "from_account": "AML0001_1",
+      "to_account": "AML0002_1",
+      "amount": 87498.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "structuring",
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e8277082",
+      "from_account": "AML0001_1",
+      "to_account": "AML0006_1",
+      "amount": 94660.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "structuring",
+      "timestamp": "2026-03-02 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "9e305be5",
+      "from_account": "AML0001_1",
+      "to_account": "AML0003_1",
+      "amount": 83171.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "structuring",
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "d968eba5",
+      "from_account": "AML0001_1",
+      "to_account": "AML0004_1",
+      "amount": 80698.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "structuring",
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "1a46b177",
+      "from_account": "AC0045_1",
+      "to_account": "AC0047_1",
+      "amount": 800000,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "circular",
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "0d8999c8",
+      "from_account": "AC0047_1",
+      "to_account": "AC0003_1",
+      "amount": 800000,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "circular",
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "1b55746d",
+      "from_account": "AC0003_1",
+      "to_account": "AC0014_1",
+      "amount": 800000,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "circular",
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "a403bd0a",
+      "from_account": "AC0014_1",
+      "to_account": "AC0045_1",
+      "amount": 800000,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "circular",
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "bfa85e35",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0047_1",
+      "amount": 86071.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "267ff9e6",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0045_1",
+      "amount": 99759.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "e57f51fa",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0006_2",
+      "amount": 125119.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-04 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "39b060ef",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0007_2",
+      "amount": 115563.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "87052059",
+      "from_account": "AFR0001_1",
+      "to_account": "AML0001_1",
+      "amount": 165351.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "164af1cf",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0027_1",
+      "amount": 54444.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "8ac686b0",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0040_1",
+      "amount": 84221.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-07 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "53269abe",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0036_1",
+      "amount": 77861.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-09 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "82a1351c",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0031_1",
+      "amount": 62854.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "c3791b86",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0021_1",
+      "amount": 156966.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-06 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b94c30ab",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0012_1",
+      "amount": 107000.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-05 06:03:09",
+      "status": "completed"
+    },
+    {
+      "id": "b2c49160",
+      "from_account": "AFR0001_1",
+      "to_account": "AC0032_1",
+      "amount": 97502.0,
+      "type": "transfer",
+      "is_fraud": true,
+      "fraud_pattern": "fan_out",
+      "timestamp": "2026-03-04 06:03:09",
+      "status": "completed"
+    }
+  ],
+  "phones": [
+    {
+      "id": "PH_C0001",
+      "number": "077-9279-1434"
+    },
+    {
+      "id": "PH_C0002",
+      "number": "081-5333-1711"
+    },
+    {
+      "id": "PH_C0003",
+      "number": "082-5554-8428"
+    },
+    {
+      "id": "PH_C0004",
+      "number": "087-4598-6313"
+    },
+    {
+      "id": "PH_C0005",
+      "number": "085-7482-8517"
+    },
+    {
+      "id": "PH_C0006",
+      "number": "074-3621-7916"
+    },
+    {
+      "id": "PH_C0007",
+      "number": "084-1053-5315"
+    },
+    {
+      "id": "PH_C0008",
+      "number": "070-6310-9005"
+    },
+    {
+      "id": "PH_C0009",
+      "number": "074-3103-8787"
+    },
+    {
+      "id": "PH_C0010",
+      "number": "088-4770-4608"
+    },
+    {
+      "id": "PH_C0011",
+      "number": "085-4981-8749"
+    },
+    {
+      "id": "PH_C0012",
+      "number": "077-4139-4116"
+    },
+    {
+      "id": "PH_C0013",
+      "number": "071-9856-1241"
+    },
+    {
+      "id": "PH_C0014",
+      "number": "085-3536-4111"
+    },
+    {
+      "id": "PH_C0015",
+      "number": "071-9320-2312"
+    },
+    {
+      "id": "PH_C0016",
+      "number": "083-9565-6183"
+    },
+    {
+      "id": "PH_C0017",
+      "number": "070-8508-2638"
+    },
+    {
+      "id": "PH_C0018",
+      "number": "089-9666-1128"
+    },
+    {
+      "id": "PH_C0019",
+      "number": "076-5325-9280"
+    },
+    {
+      "id": "PH_C0020",
+      "number": "070-2832-2232"
+    },
+    {
+      "id": "PH_C0021",
+      "number": "081-4441-5088"
+    },
+    {
+      "id": "PH_C0022",
+      "number": "083-5065-5371"
+    },
+    {
+      "id": "PH_C0023",
+      "number": "078-6753-9346"
+    },
+    {
+      "id": "PH_C0024",
+      "number": "076-5173-1727"
+    },
+    {
+      "id": "PH_C0025",
+      "number": "087-3085-4143"
+    },
+    {
+      "id": "PH_C0026",
+      "number": "086-8752-3780"
+    },
+    {
+      "id": "PH_C0027",
+      "number": "076-7291-9099"
+    },
+    {
+      "id": "PH_C0028",
+      "number": "084-3184-8612"
+    },
+    {
+      "id": "PH_C0029",
+      "number": "086-8939-4919"
+    },
+    {
+      "id": "PH_C0030",
+      "number": "083-2020-4388"
+    },
+    {
+      "id": "PH_C0031",
+      "number": "087-9947-4613"
+    },
+    {
+      "id": "PH_C0032",
+      "number": "070-2375-8022"
+    },
+    {
+      "id": "PH_C0033",
+      "number": "083-5133-2341"
+    },
+    {
+      "id": "PH_C0034",
+      "number": "089-3496-4908"
+    },
+    {
+      "id": "PH_C0035",
+      "number": "088-7149-7498"
+    },
+    {
+      "id": "PH_C0036",
+      "number": "072-9289-6590"
+    },
+    {
+      "id": "PH_C0037",
+      "number": "084-8136-5397"
+    },
+    {
+      "id": "PH_C0038",
+      "number": "080-5581-5526"
+    },
+    {
+      "id": "PH_C0039",
+      "number": "079-7046-8753"
+    },
+    {
+      "id": "PH_C0040",
+      "number": "076-4545-8933"
+    },
+    {
+      "id": "PH_C0041",
+      "number": "078-1745-1893"
+    },
+    {
+      "id": "PH_C0042",
+      "number": "071-5136-8827"
+    },
+    {
+      "id": "PH_C0043",
+      "number": "077-2940-7818"
+    },
+    {
+      "id": "PH_C0044",
+      "number": "090-4457-5335"
+    },
+    {
+      "id": "PH_C0045",
+      "number": "071-4792-5720"
+    },
+    {
+      "id": "PH_C0046",
+      "number": "072-1977-3718"
+    },
+    {
+      "id": "PH_C0047",
+      "number": "078-1423-2496"
+    },
+    {
+      "id": "PH_C0048",
+      "number": "075-8141-9056"
+    },
+    {
+      "id": "PH_C0049",
+      "number": "087-1601-8451"
+    },
+    {
+      "id": "PH_C0050",
+      "number": "089-9167-8242"
+    },
+    {
+      "id": "PH_SHARED_1",
+      "number": "090-1111-2222"
+    },
+    {
+      "id": "PH_SHARED_2",
+      "number": "080-3333-4444"
+    },
+    {
+      "id": "PH_ML0001",
+      "number": "078-7841-5836"
+    },
+    {
+      "id": "PH_ML0002",
+      "number": "078-9005-9037"
+    },
+    {
+      "id": "PH_ML0003",
+      "number": "090-1962-9584"
+    },
+    {
+      "id": "PH_ML0004",
+      "number": "070-4583-9285"
+    },
+    {
+      "id": "PH_ML0005",
+      "number": "087-7739-1194"
+    },
+    {
+      "id": "PH_ML0006",
+      "number": "075-2753-2578"
+    }
+  ],
+  "addresses": [
+    {
+      "id": "AD_C0001",
+      "address": "京都府京都市 10-11-12"
+    },
+    {
+      "id": "AD_C0002",
+      "address": "千葉県千葉市 11-12-13"
+    },
+    {
+      "id": "AD_C0003",
+      "address": "埼玉県さいたま市 5-6-7"
+    },
+    {
+      "id": "AD_C0004",
+      "address": "東京都千代田区 10-11-12"
+    },
+    {
+      "id": "AD_C0005",
+      "address": "東京都渋谷区 2-3-4"
+    },
+    {
+      "id": "AD_C0006",
+      "address": "兵庫県神戸市 4-5-6"
+    },
+    {
+      "id": "AD_C0007",
+      "address": "京都府京都市 7-8-9"
+    },
+    {
+      "id": "AD_C0008",
+      "address": "東京都千代田区 4-5-6"
+    },
+    {
+      "id": "AD_C0009",
+      "address": "京都府京都市 7-8-9"
+    },
+    {
+      "id": "AD_C0010",
+      "address": "東京都千代田区 4-5-6"
+    },
+    {
+      "id": "AD_C0011",
+      "address": "福岡県福岡市 10-11-12"
+    },
+    {
+      "id": "AD_C0012",
+      "address": "京都府京都市 11-12-13"
+    },
+    {
+      "id": "AD_C0013",
+      "address": "東京都新宿区 10-11-12"
+    },
+    {
+      "id": "AD_C0014",
+      "address": "神奈川県横浜市 10-11-12"
+    },
+    {
+      "id": "AD_C0015",
+      "address": "東京都渋谷区 4-5-6"
+    },
+    {
+      "id": "AD_C0016",
+      "address": "神奈川県横浜市 10-11-12"
+    },
+    {
+      "id": "AD_C0017",
+      "address": "東京都新宿区 3-4-5"
+    },
+    {
+      "id": "AD_C0018",
+      "address": "埼玉県さいたま市 3-4-5"
+    },
+    {
+      "id": "AD_C0019",
+      "address": "北海道札幌市 2-3-4"
+    },
+    {
+      "id": "AD_C0020",
+      "address": "千葉県千葉市 7-8-9"
+    },
+    {
+      "id": "AD_C0021",
+      "address": "埼玉県さいたま市 4-5-6"
+    },
+    {
+      "id": "AD_C0022",
+      "address": "東京都渋谷区 4-5-6"
+    },
+    {
+      "id": "AD_C0023",
+      "address": "福岡県福岡市 3-4-5"
+    },
+    {
+      "id": "AD_C0024",
+      "address": "千葉県千葉市 8-9-10"
+    },
+    {
+      "id": "AD_C0025",
+      "address": "福岡県福岡市 8-9-10"
+    },
+    {
+      "id": "AD_C0026",
+      "address": "埼玉県さいたま市 4-5-6"
+    },
+    {
+      "id": "AD_C0027",
+      "address": "福岡県福岡市 10-11-12"
+    },
+    {
+      "id": "AD_C0028",
+      "address": "埼玉県さいたま市 3-4-5"
+    },
+    {
+      "id": "AD_C0029",
+      "address": "神奈川県横浜市 11-12-13"
+    },
+    {
+      "id": "AD_C0030",
+      "address": "福岡県福岡市 8-9-10"
+    },
+    {
+      "id": "AD_C0031",
+      "address": "北海道札幌市 10-11-12"
+    },
+    {
+      "id": "AD_C0032",
+      "address": "東京都渋谷区 11-12-13"
+    },
+    {
+      "id": "AD_C0033",
+      "address": "北海道札幌市 1-2-3"
+    },
+    {
+      "id": "AD_C0034",
+      "address": "東京都渋谷区 11-12-13"
+    },
+    {
+      "id": "AD_C0035",
+      "address": "千葉県千葉市 10-11-12"
+    },
+    {
+      "id": "AD_C0036",
+      "address": "東京都千代田区 8-9-10"
+    },
+    {
+      "id": "AD_C0037",
+      "address": "愛知県名古屋市 10-11-12"
+    },
+    {
+      "id": "AD_C0038",
+      "address": "京都府京都市 1-2-3"
+    },
+    {
+      "id": "AD_C0039",
+      "address": "京都府京都市 3-4-5"
+    },
+    {
+      "id": "AD_C0040",
+      "address": "神奈川県横浜市 6-7-8"
+    },
+    {
+      "id": "AD_C0041",
+      "address": "京都府京都市 2-3-4"
+    },
+    {
+      "id": "AD_C0042",
+      "address": "東京都新宿区 4-5-6"
+    },
+    {
+      "id": "AD_C0043",
+      "address": "兵庫県神戸市 6-7-8"
+    },
+    {
+      "id": "AD_C0044",
+      "address": "埼玉県さいたま市 4-5-6"
+    },
+    {
+      "id": "AD_C0045",
+      "address": "千葉県千葉市 2-3-4"
+    },
+    {
+      "id": "AD_C0046",
+      "address": "神奈川県横浜市 6-7-8"
+    },
+    {
+      "id": "AD_C0047",
+      "address": "大阪府大阪市 6-7-8"
+    },
+    {
+      "id": "AD_C0048",
+      "address": "東京都新宿区 11-12-13"
+    },
+    {
+      "id": "AD_C0049",
+      "address": "東京都新宿区 5-6-7"
+    },
+    {
+      "id": "AD_C0050",
+      "address": "東京都千代田区 10-11-12"
+    },
+    {
+      "id": "AD_SHARED_1",
+      "address": "東京都新宿区歌舞伎町1-1-1"
+    },
+    {
+      "id": "AD_SHARED_2",
+      "address": "東京都渋谷区道玄坂2-2-2"
+    },
+    {
+      "id": "AD_FR0002",
+      "address": "東京都千代田区 4-5-6"
+    },
+    {
+      "id": "AD_FR0003",
+      "address": "東京都新宿区 6-7-8"
+    },
+    {
+      "id": "AD_FR0005",
+      "address": "京都府京都市 5-6-7"
+    },
+    {
+      "id": "AD_FR0006",
+      "address": "千葉県千葉市 10-11-12"
+    },
+    {
+      "id": "AD_ML0001",
+      "address": "東京都渋谷区 10-11-12"
+    },
+    {
+      "id": "AD_ML0002",
+      "address": "北海道札幌市 7-8-9"
+    },
+    {
+      "id": "AD_ML0003",
+      "address": "東京都千代田区 4-5-6"
+    },
+    {
+      "id": "AD_ML0004",
+      "address": "北海道札幌市 5-6-7"
+    },
+    {
+      "id": "AD_ML0005",
+      "address": "東京都千代田区 3-4-5"
+    },
+    {
+      "id": "AD_ML0006",
+      "address": "京都府京都市 7-8-9"
+    }
+  ],
+  "emails": [
+    {
+      "id": "EM_C0001",
+      "email": "湊_833@icloud.com"
+    },
+    {
+      "id": "EM_C0002",
+      "email": "愛_649@gmail.com"
+    },
+    {
+      "id": "EM_C0003",
+      "email": "蓮_266@outlook.com"
+    },
+    {
+      "id": "EM_C0004",
+      "email": "陽菜_941@gmail.com"
+    },
+    {
+      "id": "EM_C0005",
+      "email": "拓海_242@yahoo.co.jp"
+    },
+    {
+      "id": "EM_C0006",
+      "email": "莉子_494@icloud.com"
+    },
+    {
+      "id": "EM_C0007",
+      "email": "紬_619@gmail.com"
+    },
+    {
+      "id": "EM_C0008",
+      "email": "湊_471@outlook.com"
+    },
+    {
+      "id": "EM_C0009",
+      "email": "愛_371@icloud.com"
+    },
+    {
+      "id": "EM_C0010",
+      "email": "翔太_824@gmail.com"
+    },
+    {
+      "id": "EM_C0011",
+      "email": "愛_196@gmail.com"
+    },
+    {
+      "id": "EM_C0012",
+      "email": "芽依_243@icloud.com"
+    },
+    {
+      "id": "EM_C0013",
+      "email": "優子_270@icloud.com"
+    },
+    {
+      "id": "EM_C0014",
+      "email": "凛_159@gmail.com"
+    },
+    {
+      "id": "EM_C0015",
+      "email": "莉子_709@gmail.com"
+    },
+    {
+      "id": "EM_C0016",
+      "email": "芽依_785@outlook.com"
+    },
+    {
+      "id": "EM_C0017",
+      "email": "愛_318@outlook.com"
+    },
+    {
+      "id": "EM_C0018",
+      "email": "健太_406@gmail.com"
+    },
+    {
+      "id": "EM_C0019",
+      "email": "健太_966@gmail.com"
+    },
+    {
+      "id": "EM_C0020",
+      "email": "一郎_658@gmail.com"
+    },
+    {
+      "id": "EM_C0021",
+      "email": "陽菜_462@icloud.com"
+    },
+    {
+      "id": "EM_C0022",
+      "email": "紬_491@gmail.com"
+    },
+    {
+      "id": "EM_C0023",
+      "email": "凛_439@gmail.com"
+    },
+    {
+      "id": "EM_C0024",
+      "email": "美咲_101@yahoo.co.jp"
+    },
+    {
+      "id": "EM_C0025",
+      "email": "陽菜_793@yahoo.co.jp"
+    },
+    {
+      "id": "EM_C0026",
+      "email": "紬_390@outlook.com"
+    },
+    {
+      "id": "EM_C0027",
+      "email": "一郎_251@gmail.com"
+    },
+    {
+      "id": "EM_C0028",
+      "email": "美咲_672@outlook.com"
+    },
+    {
+      "id": "EM_C0029",
+      "email": "悠真_179@outlook.com"
+    },
+    {
+      "id": "EM_C0030",
+      "email": "愛_888@gmail.com"
+    },
+    {
+      "id": "EM_C0031",
+      "email": "新_379@icloud.com"
+    },
+    {
+      "id": "EM_C0032",
+      "email": "凛_286@gmail.com"
+    },
+    {
+      "id": "EM_C0033",
+      "email": "大輝_867@gmail.com"
+    },
+    {
+      "id": "EM_C0034",
+      "email": "陽菜_785@gmail.com"
+    },
+    {
+      "id": "EM_C0035",
+      "email": "新_177@yahoo.co.jp"
+    },
+    {
+      "id": "EM_C0036",
+      "email": "美咲_942@icloud.com"
+    },
+    {
+      "id": "EM_C0037",
+      "email": "美咲_950@gmail.com"
+    },
+    {
+      "id": "EM_C0038",
+      "email": "大輝_629@yahoo.co.jp"
+    },
+    {
+      "id": "EM_C0039",
+      "email": "一郎_452@icloud.com"
+    },
+    {
+      "id": "EM_C0040",
+      "email": "莉子_878@outlook.com"
+    },
+    {
+      "id": "EM_C0041",
+      "email": "美咲_814@yahoo.co.jp"
+    },
+    {
+      "id": "EM_C0042",
+      "email": "湊_510@icloud.com"
+    },
+    {
+      "id": "EM_C0043",
+      "email": "一郎_909@yahoo.co.jp"
+    },
+    {
+      "id": "EM_C0044",
+      "email": "陸_260@yahoo.co.jp"
+    },
+    {
+      "id": "EM_C0045",
+      "email": "優子_819@icloud.com"
+    },
+    {
+      "id": "EM_C0046",
+      "email": "一郎_866@outlook.com"
+    },
+    {
+      "id": "EM_C0047",
+      "email": "悠真_701@gmail.com"
+    },
+    {
+      "id": "EM_C0048",
+      "email": "芽依_456@icloud.com"
+    },
+    {
+      "id": "EM_C0049",
+      "email": "拓海_358@outlook.com"
+    },
+    {
+      "id": "EM_C0050",
+      "email": "美咲_373@yahoo.co.jp"
+    },
+    {
+      "id": "EM_FR0001",
+      "email": "朝陽_454@icloud.com"
+    },
+    {
+      "id": "EM_FR0002",
+      "email": "湊_523@outlook.com"
+    },
+    {
+      "id": "EM_FR0003",
+      "email": "朝陽_337@gmail.com"
+    },
+    {
+      "id": "EM_FR0004",
+      "email": "優子_237@icloud.com"
+    },
+    {
+      "id": "EM_FR0005",
+      "email": "大輝_188@icloud.com"
+    },
+    {
+      "id": "EM_FR0006",
+      "email": "芽依_163@gmail.com"
+    },
+    {
+      "id": "EM_FR0007",
+      "email": "悠真_525@icloud.com"
+    },
+    {
+      "id": "EM_FR0008",
+      "email": "葵_219@yahoo.co.jp"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "C0001",
+      "to": "PH_C0001",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0001",
+      "to": "AD_C0001",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0001",
+      "to": "EM_C0001",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0002",
+      "to": "PH_C0002",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0002",
+      "to": "AD_C0002",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0002",
+      "to": "EM_C0002",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0003",
+      "to": "PH_C0003",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0003",
+      "to": "AD_C0003",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0003",
+      "to": "EM_C0003",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0004",
+      "to": "PH_C0004",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0004",
+      "to": "AD_C0004",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0004",
+      "to": "EM_C0004",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0005",
+      "to": "PH_C0005",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0005",
+      "to": "AD_C0005",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0005",
+      "to": "EM_C0005",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0006",
+      "to": "PH_C0006",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0006",
+      "to": "AD_C0006",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0006",
+      "to": "EM_C0006",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0007",
+      "to": "PH_C0007",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0007",
+      "to": "AD_C0007",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0007",
+      "to": "EM_C0007",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0008",
+      "to": "PH_C0008",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0008",
+      "to": "AD_C0008",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0008",
+      "to": "EM_C0008",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0009",
+      "to": "PH_C0009",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0009",
+      "to": "AD_C0009",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0009",
+      "to": "EM_C0009",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0010",
+      "to": "PH_C0010",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0010",
+      "to": "AD_C0010",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0010",
+      "to": "EM_C0010",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0011",
+      "to": "PH_C0011",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0011",
+      "to": "AD_C0011",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0011",
+      "to": "EM_C0011",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0012",
+      "to": "PH_C0012",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0012",
+      "to": "AD_C0012",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0012",
+      "to": "EM_C0012",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0013",
+      "to": "PH_C0013",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0013",
+      "to": "AD_C0013",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0013",
+      "to": "EM_C0013",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0014",
+      "to": "PH_C0014",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0014",
+      "to": "AD_C0014",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0014",
+      "to": "EM_C0014",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0015",
+      "to": "PH_C0015",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0015",
+      "to": "AD_C0015",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0015",
+      "to": "EM_C0015",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0016",
+      "to": "PH_C0016",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0016",
+      "to": "AD_C0016",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0016",
+      "to": "EM_C0016",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0017",
+      "to": "PH_C0017",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0017",
+      "to": "AD_C0017",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0017",
+      "to": "EM_C0017",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0018",
+      "to": "PH_C0018",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0018",
+      "to": "AD_C0018",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0018",
+      "to": "EM_C0018",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0019",
+      "to": "PH_C0019",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0019",
+      "to": "AD_C0019",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0019",
+      "to": "EM_C0019",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0020",
+      "to": "PH_C0020",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0020",
+      "to": "AD_C0020",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0020",
+      "to": "EM_C0020",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0021",
+      "to": "PH_C0021",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0021",
+      "to": "AD_C0021",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0021",
+      "to": "EM_C0021",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0022",
+      "to": "PH_C0022",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0022",
+      "to": "AD_C0022",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0022",
+      "to": "EM_C0022",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0023",
+      "to": "PH_C0023",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0023",
+      "to": "AD_C0023",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0023",
+      "to": "EM_C0023",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0024",
+      "to": "PH_C0024",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0024",
+      "to": "AD_C0024",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0024",
+      "to": "EM_C0024",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0025",
+      "to": "PH_C0025",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0025",
+      "to": "AD_C0025",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0025",
+      "to": "EM_C0025",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0026",
+      "to": "PH_C0026",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0026",
+      "to": "AD_C0026",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0026",
+      "to": "EM_C0026",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0027",
+      "to": "PH_C0027",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0027",
+      "to": "AD_C0027",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0027",
+      "to": "EM_C0027",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0028",
+      "to": "PH_C0028",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0028",
+      "to": "AD_C0028",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0028",
+      "to": "EM_C0028",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0029",
+      "to": "PH_C0029",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0029",
+      "to": "AD_C0029",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0029",
+      "to": "EM_C0029",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0030",
+      "to": "PH_C0030",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0030",
+      "to": "AD_C0030",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0030",
+      "to": "EM_C0030",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0031",
+      "to": "PH_C0031",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0031",
+      "to": "AD_C0031",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0031",
+      "to": "EM_C0031",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0032",
+      "to": "PH_C0032",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0032",
+      "to": "AD_C0032",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0032",
+      "to": "EM_C0032",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0033",
+      "to": "PH_C0033",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0033",
+      "to": "AD_C0033",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0033",
+      "to": "EM_C0033",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0034",
+      "to": "PH_C0034",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0034",
+      "to": "AD_C0034",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0034",
+      "to": "EM_C0034",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0035",
+      "to": "PH_C0035",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0035",
+      "to": "AD_C0035",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0035",
+      "to": "EM_C0035",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0036",
+      "to": "PH_C0036",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0036",
+      "to": "AD_C0036",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0036",
+      "to": "EM_C0036",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0037",
+      "to": "PH_C0037",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0037",
+      "to": "AD_C0037",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0037",
+      "to": "EM_C0037",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0038",
+      "to": "PH_C0038",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0038",
+      "to": "AD_C0038",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0038",
+      "to": "EM_C0038",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0039",
+      "to": "PH_C0039",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0039",
+      "to": "AD_C0039",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0039",
+      "to": "EM_C0039",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0040",
+      "to": "PH_C0040",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0040",
+      "to": "AD_C0040",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0040",
+      "to": "EM_C0040",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0041",
+      "to": "PH_C0041",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0041",
+      "to": "AD_C0041",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0041",
+      "to": "EM_C0041",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0042",
+      "to": "PH_C0042",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0042",
+      "to": "AD_C0042",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0042",
+      "to": "EM_C0042",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0043",
+      "to": "PH_C0043",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0043",
+      "to": "AD_C0043",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0043",
+      "to": "EM_C0043",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0044",
+      "to": "PH_C0044",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0044",
+      "to": "AD_C0044",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0044",
+      "to": "EM_C0044",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0045",
+      "to": "PH_C0045",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0045",
+      "to": "AD_C0045",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0045",
+      "to": "EM_C0045",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0046",
+      "to": "PH_C0046",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0046",
+      "to": "AD_C0046",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0046",
+      "to": "EM_C0046",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0047",
+      "to": "PH_C0047",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0047",
+      "to": "AD_C0047",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0047",
+      "to": "EM_C0047",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0048",
+      "to": "PH_C0048",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0048",
+      "to": "AD_C0048",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0048",
+      "to": "EM_C0048",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0049",
+      "to": "PH_C0049",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0049",
+      "to": "AD_C0049",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0049",
+      "to": "EM_C0049",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "C0050",
+      "to": "PH_C0050",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "C0050",
+      "to": "AD_C0050",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "C0050",
+      "to": "EM_C0050",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "FR0001",
+      "to": "PH_SHARED_1",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0001",
+      "to": "PH_SHARED_2",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0001",
+      "to": "AD_SHARED_1",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "FR0001",
+      "to": "EM_FR0001",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "FR0002",
+      "to": "PH_SHARED_1",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0002",
+      "to": "AD_FR0002",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "FR0002",
+      "to": "EM_FR0002",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "FR0003",
+      "to": "PH_SHARED_2",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0003",
+      "to": "PH_SHARED_1",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0003",
+      "to": "AD_FR0003",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "FR0003",
+      "to": "EM_FR0003",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "FR0004",
+      "to": "PH_SHARED_2",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0004",
+      "to": "AD_SHARED_2",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "FR0004",
+      "to": "EM_FR0004",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "FR0005",
+      "to": "PH_SHARED_2",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0005",
+      "to": "AD_FR0005",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "FR0005",
+      "to": "EM_FR0005",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "FR0006",
+      "to": "PH_SHARED_1",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0006",
+      "to": "PH_SHARED_2",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0006",
+      "to": "AD_FR0006",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "FR0006",
+      "to": "EM_FR0006",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "FR0007",
+      "to": "PH_SHARED_2",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0007",
+      "to": "AD_SHARED_2",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "FR0007",
+      "to": "EM_FR0007",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "FR0008",
+      "to": "PH_SHARED_1",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "FR0008",
+      "to": "AD_SHARED_2",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "FR0008",
+      "to": "EM_FR0008",
+      "type": "HAS_EMAIL",
+      "from_label": "Customer",
+      "to_label": "Email"
+    },
+    {
+      "from": "ML0001",
+      "to": "PH_ML0001",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "ML0001",
+      "to": "AD_ML0001",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "ML0002",
+      "to": "PH_ML0002",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "ML0002",
+      "to": "AD_ML0002",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "ML0003",
+      "to": "PH_ML0003",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "ML0003",
+      "to": "AD_ML0003",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "ML0004",
+      "to": "PH_ML0004",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "ML0004",
+      "to": "AD_ML0004",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "ML0005",
+      "to": "PH_ML0005",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "ML0005",
+      "to": "AD_ML0005",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    },
+    {
+      "from": "ML0006",
+      "to": "PH_ML0006",
+      "type": "HAS_PHONE",
+      "from_label": "Customer",
+      "to_label": "Phone"
+    },
+    {
+      "from": "ML0006",
+      "to": "AD_ML0006",
+      "type": "HAS_ADDRESS",
+      "from_label": "Customer",
+      "to_label": "Address"
+    }
+  ]
+}
