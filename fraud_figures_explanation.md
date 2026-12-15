@@ -1,6 +1,6 @@
 # 分析結果の図の解説
 
-## 図1：不正検知分析（4分割）
+### 図1：不正検知分析（4分割）
 
 
 ![fraud_detection_analysis](output/fraud_detection_analysis.png)
