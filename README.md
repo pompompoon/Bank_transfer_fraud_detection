@@ -71,6 +71,7 @@ python scripts/load_to_neo4j.py
 python scripts/analyze_standalone.py
 ```
 ##結果
+
 <img width="622" height="444" alt="image" src="https://github.com/user-attachments/assets/c80b566f-5adf-4d37-9652-026120488713" />
 <img width="539" height="442" alt="image" src="https://github.com/user-attachments/assets/ce1f85df-56f9-4f50-9f8a-693b70357971" />
 
