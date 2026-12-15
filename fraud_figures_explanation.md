@@ -2,7 +2,8 @@
 
 ## 図1：不正取引の検知結果（4パネル）
 
-![fraud_detection_analysis](output/fraud_detection_analysis.png)
+<img width="538" height="448" alt="image" src="https://github.com/user-attachments/assets/4ac415b9-45ff-4b01-9581-3ac0e26a1e0e" />
+
 
 ### (a) 送金ネットワークの分類（Transaction Network - Fraud Classification）
 
@@ -32,7 +33,8 @@
 
 ## 図2：詐欺リングの共有連絡先分析（Fraud Ring - Shared Contact Information Analysis）
 
-![fraud_ring_detail](output/fraud_ring_detail.png)
+<img width="620" height="443" alt="image" src="https://github.com/user-attachments/assets/47c03165-b9da-4fe7-ac50-da7f34419322" />
+
 
 - 赤＝不正顧客、緑＝電話番号、紫＝住所
 - 複数の顧客から線が集まる緑・紫のノードが**リングの証拠**となる
